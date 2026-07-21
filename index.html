@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=MedievalSharp&family=IM+Fell+English:ital@0;1&family=EB+Garamond:wght@400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="grain-overlay" aria-hidden="true"></div>
+
+<!-- NAV -->
+<nav class="quest-nav" id="quest-nav">
+  <div class="quest-nav__crest">&#9876;</div>
+  <ul class="quest-nav__links">
+    <li><a href="#hero" data-nav="hero">Title</a></li>
+    <li><a href="#about" data-nav="about">Character</a></li>
+    <li><a href="#skills" data-nav="skills">Inventory</a></li>
+    <li><a href="#projects" data-nav="projects">Quests</a></li>
+    <li><a href="#timeline" data-nav="timeline">Chronicle</a></li>
+    <li><a href="#contact" data-nav="contact">Raven</a></li>
+  </ul>
+</nav>
+
+<!-- HERO / TITLE SCREEN -->
+<section id="hero" class="hero">
+  <div class="hero__compass" aria-hidden="true">
+    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="48" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="0.5"/>
+      <path d="M50 4 L54 50 L50 96 L46 50 Z" fill="currentColor" opacity="0.8"/>
+      <path d="M4 50 L50 46 L96 50 L50 54 Z" fill="currentColor" opacity="0.5"/>
+      <text x="50" y="14" text-anchor="middle" font-size="8" fill="currentColor">N</text>
+      <text x="50" y="92" text-anchor="middle" font-size="8" fill="currentColor">S</text>
+      <text x="10" y="53" text-anchor="middle" font-size="8" fill="currentColor">W</text>
+      <text x="90" y="53" text-anchor="middle" font-size="8" fill="currentColor">E</text>
+    </svg>
+  </div>
+  <p class="hero__eyebrow" id="hero-eyebrow"></p>
+  <h1 class="hero__name" id="hero-name"></h1>
+  <p class="hero__role" id="hero-role"></p>
+  <p class="hero__tagline" id="hero-tagline"></p>
+  <a href="#about" class="btn btn--gold" id="hero-cta"></a>
+  <div class="hero__scroll-hint">&#9660;</div>
+</section>
+
+<!-- ABOUT / CHARACTER SHEET -->
+<section id="about" class="about">
+  <h2 class="section-title">Character Sheet</h2>
+  <div class="char-sheet ornate-frame">
+    <div class="char-sheet__portrait">
+      <div class="portrait-medallion" id="about-portrait"></div>
+      <p class="char-sheet__level" id="about-level"></p>
+      <p class="char-sheet__class" id="about-class"></p>
+    </div>
+    <div class="char-sheet__body">
+      <p class="char-sheet__bio" id="about-bio"></p>
+      <div class="char-sheet__stats" id="about-stats"></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS / INVENTORY -->
+<section id="skills" class="skills">
+  <h2 class="section-title">Inventory</h2>
+  <div class="skills__grid" id="skills-grid"></div>
+</section>
+
+<!-- PROJECTS / QUEST LOG -->
+<section id="projects" class="projects">
+  <h2 class="section-title">Quest Log</h2>
+  <div class="quest-log" id="quest-log"></div>
+</section>
+
+<!-- TIMELINE / CHRONICLE -->
+<section id="timeline" class="timeline">
+  <h2 class="section-title">The Chronicle</h2>
+  <div class="timeline__track" id="timeline-track"></div>
+</section>
+
+<!-- CONTACT / SEND A RAVEN -->
+<section id="contact" class="contact">
+  <h2 class="section-title" id="contact-heading"></h2>
+  <div class="letter ornate-frame">
+    <p class="letter__subtext" id="contact-subtext"></p>
+    <a class="btn btn--gold" id="contact-email"></a>
+    <div class="letter__links" id="contact-links"></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p id="footer-text"></p>
+</footer>
+
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
